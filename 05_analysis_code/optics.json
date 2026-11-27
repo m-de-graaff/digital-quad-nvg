@@ -1,0 +1,1058 @@
+{
+ "single glass lens": {
+  "white": {
+   "efl": 15.32,
+   "bfl": 11.74,
+   "length": 9.0,
+   "hfov": 36.6,
+   "fields": [
+    {
+     "angle": 0.0,
+     "blur_arcmin": 5.78,
+     "blur_refocused_arcmin": 5.78,
+     "refocus_dioptres": 0.0,
+     "blur_mono_arcmin": 3.87,
+     "colour_fringe_arcmin": 0.0,
+     "distortion_pct": 0.0,
+     "light_pct": 100
+    },
+    {
+     "angle": 6.4,
+     "blur_arcmin": 66.12,
+     "blur_refocused_arcmin": 36.33,
+     "refocus_dioptres": -4.69,
+     "blur_mono_arcmin": 65.02,
+     "colour_fringe_arcmin": 10.6,
+     "distortion_pct": -8.9,
+     "light_pct": 100
+    },
+    {
+     "angle": 12.8,
+     "blur_arcmin": 445.66,
+     "blur_refocused_arcmin": 330.1,
+     "refocus_dioptres": -7.41,
+     "blur_mono_arcmin": 443.94,
+     "colour_fringe_arcmin": 28.82,
+     "distortion_pct": -38.5,
+     "light_pct": 100
+    },
+    {
+     "angle": 18.3,
+     "blur_arcmin": 1296.61,
+     "blur_refocused_arcmin": 1098.81,
+     "refocus_dioptres": -7.41,
+     "blur_mono_arcmin": 1273.51,
+     "colour_fringe_arcmin": 93.07,
+     "distortion_pct": -86.9,
+     "light_pct": 61
+    }
+   ],
+   "worst_blur": 1296.61,
+   "worst_blur_refocused": 1098.81
+  },
+  "curve": {
+   "efl": 15.32,
+   "bfl": 11.74,
+   "length": 9.0,
+   "hfov": 36.6,
+   "fields": [
+    {
+     "angle": 0.0,
+     "blur_arcmin": 5.78,
+     "blur_refocused_arcmin": 5.78,
+     "refocus_dioptres": 0.0,
+     "blur_mono_arcmin": 3.87,
+     "colour_fringe_arcmin": 0.0,
+     "distortion_pct": 0.0,
+     "light_pct": 100
+    },
+    {
+     "angle": 2.3,
+     "blur_arcmin": 12.26,
+     "blur_refocused_arcmin": 10.7,
+     "refocus_dioptres": -0.51,
+     "blur_mono_arcmin": 10.87,
+     "colour_fringe_arcmin": 3.6,
+     "distortion_pct": -3.1,
+     "light_pct": 100
+    },
+    {
+     "angle": 4.6,
+     "blur_arcmin": 34.31,
+     "blur_refocused_arcmin": 22.17,
+     "refocus_dioptres": -2.3,
+     "blur_mono_arcmin": 33.17,
+     "colour_fringe_arcmin": 7.36,
+     "distortion_pct": -5.5,
+     "light_pct": 100
+    },
+    {
+     "angle": 6.9,
+     "blur_arcmin": 76.59,
+     "blur_refocused_arcmin": 40.75,
+     "refocus_dioptres": -5.37,
+     "blur_mono_arcmin": 75.5,
+     "colour_fringe_arcmin": 11.47,
+     "distortion_pct": -9.9,
+     "light_pct": 100
+    },
+    {
+     "angle": 9.2,
+     "blur_arcmin": 150.7,
+     "blur_refocused_arcmin": 79.04,
+     "refocus_dioptres": -7.41,
+     "blur_mono_arcmin": 149.56,
+     "colour_fringe_arcmin": 16.3,
+     "distortion_pct": -16.9,
+     "light_pct": 100
+    },
+    {
+     "angle": 11.4,
+     "blur_arcmin": 289.07,
+     "blur_refocused_arcmin": 192.77,
+     "refocus_dioptres": -7.41,
+     "blur_mono_arcmin": 287.72,
+     "colour_fringe_arcmin": 22.82,
+     "distortion_pct": -28.1,
+     "light_pct": 100
+    },
+    {
+     "angle": 13.7,
+     "blur_arcmin": 631.88,
+     "blur_refocused_arcmin": 495.35,
+     "refocus_dioptres": -7.41,
+     "blur_mono_arcmin": 629.43,
+     "colour_fringe_arcmin": 35.43,
+     "distortion_pct": -48.5,
+     "light_pct": 100
+    },
+    {
+     "angle": 16.0,
+     "blur_arcmin": 1193.62,
+     "blur_refocused_arcmin": 1000.99,
+     "refocus_dioptres": -7.41,
+     "blur_mono_arcmin": 1167.52,
+     "colour_fringe_arcmin": 72.84,
+     "distortion_pct": -72.3,
+     "light_pct": 87
+    },
+    {
+     "angle": 18.3,
+     "blur_arcmin": 1296.61,
+     "blur_refocused_arcmin": 1098.81,
+     "refocus_dioptres": -7.41,
+     "blur_mono_arcmin": 1273.51,
+     "colour_fringe_arcmin": 93.07,
+     "distortion_pct": -86.9,
+     "light_pct": 61
+    }
+   ],
+   "worst_blur": 1296.61,
+   "worst_blur_refocused": 1098.81
+  },
+  "elements": [
+   [
+    "lens",
+    14.2,
+    -14.2,
+    9.0,
+    "BK7",
+    9.4
+   ]
+  ]
+ },
+ "single plastic asphere": {
+  "white": {
+   "efl": 13.95,
+   "bfl": 13.48,
+   "length": 7.0,
+   "hfov": 39.9,
+   "fields": [
+    {
+     "angle": 0.0,
+     "blur_arcmin": 10.38,
+     "blur_refocused_arcmin": 10.38,
+     "refocus_dioptres": 0.0,
+     "blur_mono_arcmin": 8.29,
+     "colour_fringe_arcmin": 0.0,
+     "distortion_pct": 0.0,
+     "light_pct": 100
+    },
+    {
+     "angle": 7.0,
+     "blur_arcmin": 51.38,
+     "blur_refocused_arcmin": 38.99,
+     "refocus_dioptres": -3.18,
+     "blur_mono_arcmin": 48.33,
+     "colour_fringe_arcmin": 17.23,
+     "distortion_pct": -1.8,
+     "light_pct": 100
+    },
+    {
+     "angle": 14.0,
+     "blur_arcmin": 79.9,
+     "blur_refocused_arcmin": 53.27,
+     "refocus_dioptres": -6.68,
+     "blur_mono_arcmin": 71.9,
+     "colour_fringe_arcmin": 38.39,
+     "distortion_pct": 5.0,
+     "light_pct": 100
+    },
+    {
+     "angle": 20.0,
+     "blur_arcmin": 53.82,
+     "blur_refocused_arcmin": 52.53,
+     "refocus_dioptres": -1.75,
+     "blur_mono_arcmin": 33.03,
+     "colour_fringe_arcmin": 50.81,
+     "distortion_pct": 18.3,
+     "light_pct": 77
+    }
+   ],
+   "worst_blur": 79.9,
+   "worst_blur_refocused": 53.27
+  },
+  "curve": {
+   "efl": 13.95,
+   "bfl": 13.48,
+   "length": 7.0,
+   "hfov": 39.9,
+   "fields": [
+    {
+     "angle": 0.0,
+     "blur_arcmin": 10.38,
+     "blur_refocused_arcmin": 10.38,
+     "refocus_dioptres": 0.0,
+     "blur_mono_arcmin": 8.29,
+     "colour_fringe_arcmin": 0.0,
+     "distortion_pct": 0.0,
+     "light_pct": 100
+    },
+    {
+     "angle": 2.5,
+     "blur_arcmin": 18.18,
+     "blur_refocused_arcmin": 17.52,
+     "refocus_dioptres": -0.41,
+     "blur_mono_arcmin": 16.14,
+     "colour_fringe_arcmin": 5.81,
+     "distortion_pct": -2.4,
+     "light_pct": 100
+    },
+    {
+     "angle": 5.0,
+     "blur_arcmin": 35.17,
+     "blur_refocused_arcmin": 29.61,
+     "refocus_dioptres": -1.75,
+     "blur_mono_arcmin": 32.69,
+     "colour_fringe_arcmin": 11.94,
+     "distortion_pct": -2.2,
+     "light_pct": 100
+    },
+    {
+     "angle": 7.5,
+     "blur_arcmin": 55.4,
+     "blur_refocused_arcmin": 41.13,
+     "refocus_dioptres": -3.6,
+     "blur_mono_arcmin": 52.17,
+     "colour_fringe_arcmin": 18.61,
+     "distortion_pct": -1.6,
+     "light_pct": 100
+    },
+    {
+     "angle": 10.0,
+     "blur_arcmin": 72.59,
+     "blur_refocused_arcmin": 49.68,
+     "refocus_dioptres": -5.34,
+     "blur_mono_arcmin": 68.2,
+     "colour_fringe_arcmin": 25.92,
+     "distortion_pct": -0.0,
+     "light_pct": 100
+    },
+    {
+     "angle": 12.5,
+     "blur_arcmin": 80.75,
+     "blur_refocused_arcmin": 53.47,
+     "refocus_dioptres": -6.47,
+     "blur_mono_arcmin": 74.49,
+     "colour_fringe_arcmin": 33.68,
+     "distortion_pct": 2.7,
+     "light_pct": 100
+    },
+    {
+     "angle": 15.0,
+     "blur_arcmin": 77.01,
+     "blur_refocused_arcmin": 52.36,
+     "refocus_dioptres": -6.47,
+     "blur_mono_arcmin": 67.44,
+     "colour_fringe_arcmin": 41.5,
+     "distortion_pct": 6.8,
+     "light_pct": 100
+    },
+    {
+     "angle": 17.5,
+     "blur_arcmin": 64.85,
+     "blur_refocused_arcmin": 50.21,
+     "refocus_dioptres": -5.14,
+     "blur_mono_arcmin": 49.05,
+     "colour_fringe_arcmin": 48.89,
+     "distortion_pct": 12.1,
+     "light_pct": 100
+    },
+    {
+     "angle": 20.0,
+     "blur_arcmin": 53.82,
+     "blur_refocused_arcmin": 52.53,
+     "refocus_dioptres": -1.75,
+     "blur_mono_arcmin": 33.03,
+     "colour_fringe_arcmin": 50.81,
+     "distortion_pct": 18.3,
+     "light_pct": 77
+    }
+   ],
+   "worst_blur": 80.75,
+   "worst_blur_refocused": 53.47
+  },
+  "elements": [
+   [
+    "lens",
+    0,
+    -6.9,
+    7.0,
+    "PMMA",
+    9.4,
+    0.0,
+    -1.3
+   ]
+  ]
+ },
+ "two plano-convex lenses": {
+  "white": {
+   "efl": 15.17,
+   "bfl": 11.32,
+   "length": 10.6,
+   "hfov": 37.0,
+   "fields": [
+    {
+     "angle": 0.0,
+     "blur_arcmin": 5.3,
+     "blur_refocused_arcmin": 5.3,
+     "refocus_dioptres": 0.0,
+     "blur_mono_arcmin": 2.69,
+     "colour_fringe_arcmin": 0.0,
+     "distortion_pct": 0.0,
+     "light_pct": 100
+    },
+    {
+     "angle": 6.5,
+     "blur_arcmin": 20.31,
+     "blur_refocused_arcmin": 15.15,
+     "refocus_dioptres": -1.22,
+     "blur_mono_arcmin": 17.27,
+     "colour_fringe_arcmin": 11.01,
+     "distortion_pct": -2.3,
+     "light_pct": 100
+    },
+    {
+     "angle": 12.9,
+     "blur_arcmin": 70.86,
+     "blur_refocused_arcmin": 36.32,
+     "refocus_dioptres": -5.3,
+     "blur_mono_arcmin": 67.71,
+     "colour_fringe_arcmin": 22.93,
+     "distortion_pct": -7.6,
+     "light_pct": 100
+    },
+    {
+     "angle": 18.5,
+     "blur_arcmin": 134.5,
+     "blur_refocused_arcmin": 65.12,
+     "refocus_dioptres": -7.91,
+     "blur_mono_arcmin": 130.94,
+     "colour_fringe_arcmin": 34.03,
+     "distortion_pct": -14.6,
+     "light_pct": 92
+    }
+   ],
+   "worst_blur": 134.5,
+   "worst_blur_refocused": 65.12
+  },
+  "curve": {
+   "efl": 15.17,
+   "bfl": 11.32,
+   "length": 10.6,
+   "hfov": 37.0,
+   "fields": [
+    {
+     "angle": 0.0,
+     "blur_arcmin": 5.3,
+     "blur_refocused_arcmin": 5.3,
+     "refocus_dioptres": 0.0,
+     "blur_mono_arcmin": 2.69,
+     "colour_fringe_arcmin": 0.0,
+     "distortion_pct": 0.0,
+     "light_pct": 100
+    },
+    {
+     "angle": 2.3,
+     "blur_arcmin": 7.21,
+     "blur_refocused_arcmin": 7.09,
+     "refocus_dioptres": -0.09,
+     "blur_mono_arcmin": 4.42,
+     "colour_fringe_arcmin": 3.89,
+     "distortion_pct": -0.9,
+     "light_pct": 100
+    },
+    {
+     "angle": 4.6,
+     "blur_arcmin": 12.9,
+     "blur_refocused_arcmin": 11.07,
+     "refocus_dioptres": -0.61,
+     "blur_mono_arcmin": 9.93,
+     "colour_fringe_arcmin": 7.82,
+     "distortion_pct": -1.5,
+     "light_pct": 100
+    },
+    {
+     "angle": 6.9,
+     "blur_arcmin": 22.59,
+     "blur_refocused_arcmin": 16.29,
+     "refocus_dioptres": -1.39,
+     "blur_mono_arcmin": 19.54,
+     "colour_fringe_arcmin": 11.82,
+     "distortion_pct": -2.6,
+     "light_pct": 100
+    },
+    {
+     "angle": 9.2,
+     "blur_arcmin": 36.76,
+     "blur_refocused_arcmin": 22.71,
+     "refocus_dioptres": -2.61,
+     "blur_mono_arcmin": 33.67,
+     "colour_fringe_arcmin": 15.94,
+     "distortion_pct": -4.1,
+     "light_pct": 100
+    },
+    {
+     "angle": 11.6,
+     "blur_arcmin": 56.2,
+     "blur_refocused_arcmin": 30.65,
+     "refocus_dioptres": -4.17,
+     "blur_mono_arcmin": 53.07,
+     "colour_fringe_arcmin": 20.23,
+     "distortion_pct": -6.1,
+     "light_pct": 100
+    },
+    {
+     "angle": 13.9,
+     "blur_arcmin": 82.08,
+     "blur_refocused_arcmin": 40.58,
+     "refocus_dioptres": -6.17,
+     "blur_mono_arcmin": 78.91,
+     "colour_fringe_arcmin": 24.79,
+     "distortion_pct": -8.7,
+     "light_pct": 100
+    },
+    {
+     "angle": 16.2,
+     "blur_arcmin": 116.21,
+     "blur_refocused_arcmin": 54.11,
+     "refocus_dioptres": -7.91,
+     "blur_mono_arcmin": 112.99,
+     "colour_fringe_arcmin": 29.73,
+     "distortion_pct": -11.9,
+     "light_pct": 100
+    },
+    {
+     "angle": 18.5,
+     "blur_arcmin": 134.5,
+     "blur_refocused_arcmin": 65.12,
+     "refocus_dioptres": -7.91,
+     "blur_mono_arcmin": 130.94,
+     "colour_fringe_arcmin": 34.03,
+     "distortion_pct": -14.6,
+     "light_pct": 92
+    }
+   ],
+   "worst_blur": 134.5,
+   "worst_blur_refocused": 65.12
+  },
+  "elements": [
+   [
+    "lens",
+    0,
+    -15.5,
+    4.8,
+    "BK7",
+    9.4
+   ],
+   [
+    "gap",
+    1.0
+   ],
+   [
+    "lens",
+    15.5,
+    0,
+    4.8,
+    "BK7",
+    9.4
+   ]
+  ]
+ },
+ "two achromats": {
+  "white": {
+   "efl": 17.71,
+   "bfl": 9.65,
+   "length": 22.96,
+   "hfov": 31.9,
+   "fields": [
+    {
+     "angle": 0.0,
+     "blur_arcmin": 1.42,
+     "blur_refocused_arcmin": 1.42,
+     "refocus_dioptres": 0.0,
+     "blur_mono_arcmin": 1.34,
+     "colour_fringe_arcmin": 0.0,
+     "distortion_pct": 0.0,
+     "light_pct": 100
+    },
+    {
+     "angle": 5.6,
+     "blur_arcmin": 5.84,
+     "blur_refocused_arcmin": 4.53,
+     "refocus_dioptres": -0.32,
+     "blur_mono_arcmin": 5.56,
+     "colour_fringe_arcmin": 2.09,
+     "distortion_pct": -0.8,
+     "light_pct": 100
+    },
+    {
+     "angle": 11.2,
+     "blur_arcmin": 14.31,
+     "blur_refocused_arcmin": 7.44,
+     "refocus_dioptres": -1.15,
+     "blur_mono_arcmin": 14.18,
+     "colour_fringe_arcmin": 2.58,
+     "distortion_pct": -2.2,
+     "light_pct": 100
+    },
+    {
+     "angle": 16.0,
+     "blur_arcmin": 15.05,
+     "blur_refocused_arcmin": 10.51,
+     "refocus_dioptres": -1.02,
+     "blur_mono_arcmin": 14.86,
+     "colour_fringe_arcmin": 0.96,
+     "distortion_pct": -2.9,
+     "light_pct": 100
+    }
+   ],
+   "worst_blur": 15.05,
+   "worst_blur_refocused": 10.51
+  },
+  "curve": {
+   "efl": 17.71,
+   "bfl": 9.65,
+   "length": 22.96,
+   "hfov": 31.9,
+   "fields": [
+    {
+     "angle": 0.0,
+     "blur_arcmin": 1.42,
+     "blur_refocused_arcmin": 1.42,
+     "refocus_dioptres": 0.0,
+     "blur_mono_arcmin": 1.34,
+     "colour_fringe_arcmin": 0.0,
+     "distortion_pct": 0.0,
+     "light_pct": 100
+    },
+    {
+     "angle": 2.0,
+     "blur_arcmin": 2.15,
+     "blur_refocused_arcmin": 2.13,
+     "refocus_dioptres": -0.06,
+     "blur_mono_arcmin": 1.99,
+     "colour_fringe_arcmin": 0.82,
+     "distortion_pct": -0.3,
+     "light_pct": 100
+    },
+    {
+     "angle": 4.0,
+     "blur_arcmin": 3.9,
+     "blur_refocused_arcmin": 3.42,
+     "refocus_dioptres": -0.19,
+     "blur_mono_arcmin": 3.65,
+     "colour_fringe_arcmin": 1.57,
+     "distortion_pct": -0.5,
+     "light_pct": 100
+    },
+    {
+     "angle": 6.0,
+     "blur_arcmin": 6.39,
+     "blur_refocused_arcmin": 4.8,
+     "refocus_dioptres": -0.38,
+     "blur_mono_arcmin": 6.11,
+     "colour_fringe_arcmin": 2.2,
+     "distortion_pct": -0.9,
+     "light_pct": 100
+    },
+    {
+     "angle": 8.0,
+     "blur_arcmin": 9.43,
+     "blur_refocused_arcmin": 6.09,
+     "refocus_dioptres": -0.64,
+     "blur_mono_arcmin": 9.17,
+     "colour_fringe_arcmin": 2.63,
+     "distortion_pct": -1.4,
+     "light_pct": 100
+    },
+    {
+     "angle": 10.0,
+     "blur_arcmin": 12.61,
+     "blur_refocused_arcmin": 7.08,
+     "refocus_dioptres": -0.96,
+     "blur_mono_arcmin": 12.43,
+     "colour_fringe_arcmin": 2.73,
+     "distortion_pct": -1.9,
+     "light_pct": 100
+    },
+    {
+     "angle": 12.0,
+     "blur_arcmin": 15.22,
+     "blur_refocused_arcmin": 7.56,
+     "refocus_dioptres": -1.21,
+     "blur_mono_arcmin": 15.12,
+     "colour_fringe_arcmin": 2.36,
+     "distortion_pct": -2.4,
+     "light_pct": 100
+    },
+    {
+     "angle": 14.0,
+     "blur_arcmin": 16.12,
+     "blur_refocused_arcmin": 7.69,
+     "refocus_dioptres": -1.34,
+     "blur_mono_arcmin": 16.1,
+     "colour_fringe_arcmin": 1.26,
+     "distortion_pct": -2.8,
+     "light_pct": 100
+    },
+    {
+     "angle": 16.0,
+     "blur_arcmin": 15.05,
+     "blur_refocused_arcmin": 10.51,
+     "refocus_dioptres": -1.02,
+     "blur_mono_arcmin": 14.86,
+     "colour_fringe_arcmin": 0.96,
+     "distortion_pct": -2.9,
+     "light_pct": 100
+    }
+   ],
+   "worst_blur": 16.12,
+   "worst_blur_refocused": 10.51
+  },
+  "elements": [
+   [
+    "lens",
+    76.512,
+    17.503,
+    1.5,
+    "SF5",
+    10.34
+   ],
+   [
+    "lens",
+    17.503,
+    -17.503,
+    8.98,
+    "BK7",
+    10.34
+   ],
+   [
+    "gap",
+    2.0
+   ],
+   [
+    "lens",
+    17.503,
+    -17.503,
+    8.98,
+    "BK7",
+    10.34
+   ],
+   [
+    "lens",
+    -17.503,
+    -76.512,
+    1.5,
+    "SF5",
+    10.34
+   ]
+  ]
+ },
+ "three achromats": {
+  "white": {
+   "efl": 17.7,
+   "bfl": 7.31,
+   "length": 22.72,
+   "hfov": 32.0,
+   "fields": [
+    {
+     "angle": 0.0,
+     "blur_arcmin": 0.52,
+     "blur_refocused_arcmin": 0.52,
+     "refocus_dioptres": 0.0,
+     "blur_mono_arcmin": 0.47,
+     "colour_fringe_arcmin": 0.0,
+     "distortion_pct": 0.0,
+     "light_pct": 100
+    },
+    {
+     "angle": 5.6,
+     "blur_arcmin": 3.37,
+     "blur_refocused_arcmin": 1.06,
+     "refocus_dioptres": -0.32,
+     "blur_mono_arcmin": 3.28,
+     "colour_fringe_arcmin": 0.87,
+     "distortion_pct": -1.1,
+     "light_pct": 100
+    },
+    {
+     "angle": 11.2,
+     "blur_arcmin": 12.3,
+     "blur_refocused_arcmin": 1.79,
+     "refocus_dioptres": -1.09,
+     "blur_mono_arcmin": 12.27,
+     "colour_fringe_arcmin": 1.25,
+     "distortion_pct": -4.3,
+     "light_pct": 100
+    },
+    {
+     "angle": 16.0,
+     "blur_arcmin": 25.06,
+     "blur_refocused_arcmin": 1.89,
+     "refocus_dioptres": -2.04,
+     "blur_mono_arcmin": 25.1,
+     "colour_fringe_arcmin": 0.21,
+     "distortion_pct": -8.7,
+     "light_pct": 100
+    }
+   ],
+   "worst_blur": 25.06,
+   "worst_blur_refocused": 1.89
+  },
+  "curve": {
+   "efl": 17.7,
+   "bfl": 7.31,
+   "length": 22.72,
+   "hfov": 32.0,
+   "fields": [
+    {
+     "angle": 0.0,
+     "blur_arcmin": 0.52,
+     "blur_refocused_arcmin": 0.52,
+     "refocus_dioptres": 0.0,
+     "blur_mono_arcmin": 0.47,
+     "colour_fringe_arcmin": 0.0,
+     "distortion_pct": 0.0,
+     "light_pct": 100
+    },
+    {
+     "angle": 2.0,
+     "blur_arcmin": 0.88,
+     "blur_refocused_arcmin": 0.52,
+     "refocus_dioptres": -0.06,
+     "blur_mono_arcmin": 0.8,
+     "colour_fringe_arcmin": 0.33,
+     "distortion_pct": -0.2,
+     "light_pct": 100
+    },
+    {
+     "angle": 4.0,
+     "blur_arcmin": 1.96,
+     "blur_refocused_arcmin": 0.83,
+     "refocus_dioptres": -0.19,
+     "blur_mono_arcmin": 1.87,
+     "colour_fringe_arcmin": 0.65,
+     "distortion_pct": -0.6,
+     "light_pct": 100
+    },
+    {
+     "angle": 6.0,
+     "blur_arcmin": 3.8,
+     "blur_refocused_arcmin": 1.09,
+     "refocus_dioptres": -0.32,
+     "blur_mono_arcmin": 3.71,
+     "colour_fringe_arcmin": 0.93,
+     "distortion_pct": -1.3,
+     "light_pct": 100
+    },
+    {
+     "angle": 8.0,
+     "blur_arcmin": 6.42,
+     "blur_refocused_arcmin": 1.38,
+     "refocus_dioptres": -0.57,
+     "blur_mono_arcmin": 6.34,
+     "colour_fringe_arcmin": 1.14,
+     "distortion_pct": -2.2,
+     "light_pct": 100
+    },
+    {
+     "angle": 10.0,
+     "blur_arcmin": 9.84,
+     "blur_refocused_arcmin": 1.67,
+     "refocus_dioptres": -0.83,
+     "blur_mono_arcmin": 9.79,
+     "colour_fringe_arcmin": 1.25,
+     "distortion_pct": -3.4,
+     "light_pct": 100
+    },
+    {
+     "angle": 12.0,
+     "blur_arcmin": 14.11,
+     "blur_refocused_arcmin": 1.84,
+     "refocus_dioptres": -1.21,
+     "blur_mono_arcmin": 14.1,
+     "colour_fringe_arcmin": 1.21,
+     "distortion_pct": -4.9,
+     "light_pct": 100
+    },
+    {
+     "angle": 14.0,
+     "blur_arcmin": 19.23,
+     "blur_refocused_arcmin": 1.93,
+     "refocus_dioptres": -1.6,
+     "blur_mono_arcmin": 19.25,
+     "colour_fringe_arcmin": 0.91,
+     "distortion_pct": -6.7,
+     "light_pct": 100
+    },
+    {
+     "angle": 16.0,
+     "blur_arcmin": 25.06,
+     "blur_refocused_arcmin": 1.89,
+     "refocus_dioptres": -2.04,
+     "blur_mono_arcmin": 25.1,
+     "colour_fringe_arcmin": 0.21,
+     "distortion_pct": -8.7,
+     "light_pct": 100
+    }
+   ],
+   "worst_blur": 25.06,
+   "worst_blur_refocused": 1.93
+  },
+  "elements": [
+   [
+    "lens",
+    23.165,
+    -23.165,
+    5.74,
+    "BK7",
+    9.4
+   ],
+   [
+    "lens",
+    -23.165,
+    -101.265,
+    1.5,
+    "SF5",
+    9.4
+   ],
+   [
+    "gap",
+    0.5
+   ],
+   [
+    "lens",
+    23.165,
+    -23.165,
+    5.74,
+    "BK7",
+    9.4
+   ],
+   [
+    "lens",
+    -23.165,
+    -101.265,
+    1.5,
+    "SF5",
+    9.4
+   ],
+   [
+    "gap",
+    0.5
+   ],
+   [
+    "lens",
+    23.165,
+    -23.165,
+    5.74,
+    "BK7",
+    9.4
+   ],
+   [
+    "lens",
+    -23.165,
+    -101.265,
+    1.5,
+    "SF5",
+    9.4
+   ]
+  ]
+ },
+ "three achromats er18.0 pupil4.0": {
+  "white": {
+   "efl": 17.7,
+   "bfl": 7.31,
+   "length": 22.72,
+   "hfov": 32.0,
+   "fields": [
+    {
+     "angle": 0.0,
+     "blur_arcmin": 0.52,
+     "blur_refocused_arcmin": 0.52,
+     "refocus_dioptres": 0.0,
+     "blur_mono_arcmin": 0.47,
+     "colour_fringe_arcmin": 0.0,
+     "distortion_pct": 0.0,
+     "light_pct": 100
+    },
+    {
+     "angle": 5.6,
+     "blur_arcmin": 3.04,
+     "blur_refocused_arcmin": 0.85,
+     "refocus_dioptres": -0.26,
+     "blur_mono_arcmin": 2.95,
+     "colour_fringe_arcmin": 0.85,
+     "distortion_pct": -1.0,
+     "light_pct": 100
+    },
+    {
+     "angle": 11.2,
+     "blur_arcmin": 10.91,
+     "blur_refocused_arcmin": 1.43,
+     "refocus_dioptres": -0.96,
+     "blur_mono_arcmin": 10.84,
+     "colour_fringe_arcmin": 1.46,
+     "distortion_pct": -3.8,
+     "light_pct": 100
+    },
+    {
+     "angle": 16.0,
+     "blur_arcmin": 22.14,
+     "blur_refocused_arcmin": 1.71,
+     "refocus_dioptres": -1.85,
+     "blur_mono_arcmin": 22.14,
+     "colour_fringe_arcmin": 1.38,
+     "distortion_pct": -7.8,
+     "light_pct": 100
+    }
+   ],
+   "worst_blur": 22.14,
+   "worst_blur_refocused": 1.71
+  }
+ },
+ "three achromats er26.0 pupil4.0": {
+  "white": {
+   "efl": 17.7,
+   "bfl": 7.31,
+   "length": 22.72,
+   "hfov": 32.0,
+   "fields": [
+    {
+     "angle": 0.0,
+     "blur_arcmin": 0.52,
+     "blur_refocused_arcmin": 0.52,
+     "refocus_dioptres": 0.0,
+     "blur_mono_arcmin": 0.47,
+     "colour_fringe_arcmin": 0.0,
+     "distortion_pct": 0.0,
+     "light_pct": 100
+    },
+    {
+     "angle": 5.6,
+     "blur_arcmin": 3.92,
+     "blur_refocused_arcmin": 1.3,
+     "refocus_dioptres": -0.32,
+     "blur_mono_arcmin": 3.85,
+     "colour_fringe_arcmin": 0.88,
+     "distortion_pct": -1.3,
+     "light_pct": 100
+    },
+    {
+     "angle": 11.2,
+     "blur_arcmin": 14.56,
+     "blur_refocused_arcmin": 2.44,
+     "refocus_dioptres": -1.21,
+     "blur_mono_arcmin": 14.57,
+     "colour_fringe_arcmin": 0.85,
+     "distortion_pct": -4.9,
+     "light_pct": 100
+    },
+    {
+     "angle": 16.0,
+     "blur_arcmin": 23.94,
+     "blur_refocused_arcmin": 1.87,
+     "refocus_dioptres": -2.17,
+     "blur_mono_arcmin": 23.98,
+     "colour_fringe_arcmin": 0.71,
+     "distortion_pct": -9.4,
+     "light_pct": 77
+    }
+   ],
+   "worst_blur": 23.94,
+   "worst_blur_refocused": 2.44
+  }
+ },
+ "three achromats er22.0 pupil6.0": {
+  "white": {
+   "efl": 17.7,
+   "bfl": 7.27,
+   "length": 22.72,
+   "hfov": 32.0,
+   "fields": [
+    {
+     "angle": 0.0,
+     "blur_arcmin": 1.22,
+     "blur_refocused_arcmin": 1.22,
+     "refocus_dioptres": 0.0,
+     "blur_mono_arcmin": 1.19,
+     "colour_fringe_arcmin": 0.0,
+     "distortion_pct": 0.0,
+     "light_pct": 100
+    },
+    {
+     "angle": 5.6,
+     "blur_arcmin": 5.06,
+     "blur_refocused_arcmin": 1.95,
+     "refocus_dioptres": -0.26,
+     "blur_mono_arcmin": 5.01,
+     "colour_fringe_arcmin": 0.77,
+     "distortion_pct": -1.1,
+     "light_pct": 100
+    },
+    {
+     "angle": 11.2,
+     "blur_arcmin": 18.33,
+     "blur_refocused_arcmin": 3.17,
+     "refocus_dioptres": -1.02,
+     "blur_mono_arcmin": 18.33,
+     "colour_fringe_arcmin": 0.97,
+     "distortion_pct": -4.3,
+     "light_pct": 100
+    },
+    {
+     "angle": 16.0,
+     "blur_arcmin": 33.0,
+     "blur_refocused_arcmin": 3.03,
+     "refocus_dioptres": -1.92,
+     "blur_mono_arcmin": 33.05,
+     "colour_fringe_arcmin": 0.34,
+     "distortion_pct": -8.3,
+     "light_pct": 87
+    }
+   ],
+   "worst_blur": 33.0,
+   "worst_blur_refocused": 3.17
+  }
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "valid": {
+  "pod_body": true,
+  "eyepiece_module": true,
+  "objective_cap": true,
+  "core": true,
+  "camera_mount": true,
+  "bridge": true,
+  "bridge_cover": true
+ },
+ "clash_mm3": {
+  "worst": 0.0,
+  "bridge~pods@ipd56": 0.0,
+  "bridge~pods@ipd64": 0.0,
+  "bridge~pods@ipd74": 0.0
+ },
+ "clearance_mm": {
+  "lens envelope to window, core fully forward": 1.15,
+  "camera mount to objective-cap spigot, core fully forward": 0.6,
+  "camera mount and aiming screws to tube bore": 0.92,
+  "camera body to the frame it tilts in": 1.0,
+  "camera collar to core (room to tilt)": 1.0,
+  "eyepiece glass to module (lens 1 seat excluded)": 0.2,
+  "camera unit tilted +/-2.5 deg (yaw and pitch) to everything around it": 0.68,
+  "board keeper screw to tube bore": 2.29,
+  "core to objective cap, core fully forward": 0.5,
+  "OLED mast to eyepiece module, core fully back": 0.69,
+  "OLED mast to lens retainer, core fully back": 6.6,
+  "OLED mast to body, core fully back": 3.1,
+  "driver board to tube bore": 3.2,
+  "driver components keep-out (4 mm) to core": 1.0,
+  "camera plug to driver board": 6.5,
+  "inline connector to tube bore": 2.75,
+  "inner core to outer core (rigid parts, core fully back)": 3.47,
+  "closest wire to the tube wall": 0.95,
+  "left pod to right pod @ IPD 56": 12.4,
+  "left pod to right pod @ IPD 64": 20.4,
+  "left pod to right pod @ IPD 74": 30.4
+ },
+ "insertion": {
+  "in core slides in from the front (other core already fitted)": "ok",
+  "out core slides in from the front (other core already fitted)": "ok",
+  "objective cap plugs in": "ok"
+ },
+ "seals": {
+  "objective_cap": {
+   "oring": "34 x 2.0",
+   "type": "radial",
+   "squeeze_pct": 20
+  },
+  "window": {
+   "oring": "26 x 1.5",
+   "type": "face",
+   "squeeze_pct": 27
+  },
+  "eyepiece_module": {
+   "oring": "2.0 mm cord, ~157 mm",
+   "type": "face",
+   "squeeze_pct": 25
+  },
+  "focus_lock_screw": {
+   "oring": "3 x 1.5",
+   "type": "under screw head",
+   "squeeze_pct": 27
+  },
+  "bridge_cover": {
+   "oring": "1.5 mm cord, ~106 mm",
+   "type": "face",
+   "squeeze_pct": 27
+  }
+ },
+ "leak_test": {
+  "all seals fitted": "sealed",
+  "control: without cap seal": "leaks (expected)",
+  "control: without window seal": "leaks (expected)",
+  "control: without rear seal": "leaks (expected)",
+  "control: without lock seal": "leaks (expected)",
+  "control: without potting seal": "leaks (expected)"
+ },
+ "volume_cm3": {
+  "pod_body": 52.31,
+  "eyepiece_module": 32.04,
+  "objective_cap": 18.8,
+  "core": 7.3,
+  "camera_mount": 1.29,
+  "bridge": 45.1,
+  "bridge_cover": 3.08
+ },
+ "mass_g": {
+  "printed_if_solid": 405,
+  "printed_typical_infill": 291,
+  "hardware_estimate": {
+   "cameras": 36,
+   "m12_lenses": 24,
+   "oled_and_driver": 32,
+   "eyepiece_achromats": 72.0,
+   "windows": 8.8,
+   "screws_nuts_inserts_orings": 30,
+   "wiring_connectors_gx12": 38,
+   "potting": 6,
+   "metal_mount_shoe": 15
+  },
+  "total_estimate": 553
+ },
+ "overall_mm": {
+  "width_x": 228.3,
+  "depth_y": 143.3,
+  "height_z_without_shoe": 80.7,
+  "pod_length": 135.1,
+  "tube_dia": 42.0
+ },
+ "optics": {
+  "channel_hfov_deg": 31.7,
+  "channel_vfov_deg": 23.5,
+  "total_hfov_deg": 79.7,
+  "channel_overlap_deg": 7.7,
+  "eyepiece_flats_from_centre_mm": [
+   5.8,
+   7.3,
+   8.8
+  ],
+  "focus_travel_mm": [
+   -2.0,
+   3.5
+  ],
+  "dioptres_per_mm": 2.78,
+  "magnification_8mm_lens": 1.026
+ },
+ "stations_mm": {
+  "ep0": 27.0,
+  "rear": 25.0,
+  "pitch": 7.3,
+  "ep_last": 48.4,
+  "lip": 28.15,
+  "ring_a": 6.3,
+  "ring_b": 1.07,
+  "ep_end": 49.5,
+  "oled": 59.1,
+  "plane": 53.0,
+  "bulk": 5.0,
+  "c": 11.27,
+  "foc_neg": 2.0,
+  "foc_pos": 3.5,
+  "spine0": 67.1,
+  "drv0": 68.1,
+  "drv1": 96.3,
+  "cam0": 107.1,
+  "camf": 125.1,
+  "front": 131.1,
+  "spig0": 121.1,
+  "lens_front": 149.1,
+  "win0": 153.7,
+  "win1": 156.3,
+  "clip1": 157.7,
+  "cap_front": 160.1,
+  "lock": 106.1,
+  "tslot0": 99.3,
+  "tslot1": 111.4,
+  "bh0": 104.6,
+  "bh1": 108.6,
+  "mount0": 111.6,
+  "mount1": 119.6,
+  "cam_screw": 116.1,
+  "rib0": 66.0,
+  "rib1": 120.6,
+  "wire_s": 75.0,
+  "cap_screw": 128.4
+ },
+ "params": {
+  "ipd": 64.0,
+  "ipd_min": 56.0,
+  "ipd_max": 74.0,
+  "toe_deg": 24.0,
+  "conv_back": 5.0,
+  "eye_relief": 22.0,
+  "ep_dia": 20.0,
+  "ep_n": 3,
+  "ep_fd": 50.0,
+  "ep_ct": 6.8,
+  "ep_gap": 0.5,
+  "ep_R1": 36.92,
+  "ep_R3": 77.89,
+  "ep_ring_ri": 8.9,
+  "ep_efl": 18.96,
+  "ep_bfl": 10.7,
+  "ep_half_h": 15.85,
+  "ep_half_v": 11.74,
+  "ep_clear": 18.5,
+  "oled_w": 17.8,
+  "oled_h": 15.2,
+  "oled_t": 3.0,
+  "oled_aw": 10.14,
+  "oled_ah": 7.64,
+  "drv_w": 28.0,
+  "drv_pcb": 1.6,
+  "drv_comp": 4.0,
+  "cam_w": 19.0,
+  "cam_len": 18.0,
+  "lens_len": 24.0,
+  "lens_dia": 17.0,
+  "win_dia": 30.0,
+  "win_t": 2.5,
+  "wall": 2.2,
+  "r_cup": 16.0,
+  "r_body": 21.0,
+  "r_open": 14.8,
+  "fit": 0.2,
+  "m3_clear": 3.4,
+  "m3_insert": 4.0,
+  "m3_insert_depth": 5.7,
+  "m25_pilot": 2.1,
+  "m25_clear": 2.8,
+  "saddle_top": 27.0,
+  "saddle_x": 8.0,
+  "beam_thk": 6.5,
+  "pwr_conn_dia": 12.2,
+  "aim_range_deg": 2.5
+ }
+}

@@ -1,0 +1,18 @@
+# Normalise line endings for text; leave everything else alone
+* text=auto
+
+*.md   text
+*.py   text eol=lf
+*.json text
+
+# CAD, archives, images and office files: never diff, merge or convert
+*.step binary
+*.stp  binary
+*.stl  binary
+*.zip  binary
+*.png  binary
+*.jpg  binary
+*.xlsx binary
+
+# Generated single-file report with embedded images: keep it out of diffs
+research_report.html -diff

@@ -1,0 +1,875 @@
+{
+ "0.0": {
+  "gaze": [
+   {
+    "gaze": 0.0,
+    "light_in": 1.0,
+    "light_out": 0.0,
+    "light": 1.0,
+    "blur": 0.57
+   },
+   {
+    "gaze": 2.0,
+    "light_in": 1.0,
+    "light_out": 0.0,
+    "light": 1.0,
+    "blur": 0.72
+   },
+   {
+    "gaze": 4.0,
+    "light_in": 1.0,
+    "light_out": 0.0,
+    "light": 1.0,
+    "blur": 1.3
+   },
+   {
+    "gaze": 6.0,
+    "light_in": 0.99,
+    "light_out": 0.0,
+    "light": 0.99,
+    "blur": 1.99
+   },
+   {
+    "gaze": 8.0,
+    "light_in": 0.75,
+    "light_out": 0.0,
+    "light": 0.75,
+    "blur": 1.73
+   },
+   {
+    "gaze": 10.0,
+    "light_in": 0.41,
+    "light_out": 0.0,
+    "light": 0.41,
+    "blur": 1.38
+   },
+   {
+    "gaze": 12.0,
+    "light_in": 0.11,
+    "light_out": 0.79,
+    "light": 0.9,
+    "blur": 1.88
+   },
+   {
+    "gaze": 14.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 1.77
+   },
+   {
+    "gaze": 16.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 1.8
+   },
+   {
+    "gaze": 18.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 2.14
+   },
+   {
+    "gaze": 20.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 2.91
+   },
+   {
+    "gaze": 22.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 3.95
+   },
+   {
+    "gaze": 24.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 5.2
+   },
+   {
+    "gaze": 26.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 6.61
+   },
+   {
+    "gaze": 28.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 8.08
+   },
+   {
+    "gaze": 30.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 9.5
+   },
+   {
+    "gaze": 32.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 10.53
+   },
+   {
+    "gaze": 34.0,
+    "light_in": 0.0,
+    "light_out": 0.77,
+    "light": 0.77,
+    "blur": 8.55
+   },
+   {
+    "gaze": 36.0,
+    "light_in": 0.0,
+    "light_out": 0.38,
+    "light": 0.38,
+    "blur": 5.48
+   },
+   {
+    "gaze": 38.0,
+    "light_in": 0.0,
+    "light_out": 0.07,
+    "light": 0.07,
+    "blur": 3.16
+   },
+   {
+    "gaze": 40.0,
+    "light_in": 0.0,
+    "light_out": 0.0,
+    "light": 0.0,
+    "blur": null
+   },
+   {
+    "gaze": 42.0,
+    "light_in": 0.0,
+    "light_out": 0.0,
+    "light": 0.0,
+    "blur": null
+   },
+   {
+    "gaze": 44.0,
+    "light_in": 0.0,
+    "light_out": 0.0,
+    "light": 0.0,
+    "blur": null
+   }
+  ],
+  "straight": [
+   {
+    "theta": 4.0,
+    "light": 1.0
+   },
+   {
+    "theta": 5.0,
+    "light": 1.0
+   },
+   {
+    "theta": 6.0,
+    "light": 1.0
+   },
+   {
+    "theta": 7.0,
+    "light": 1.0
+   },
+   {
+    "theta": 8.0,
+    "light": 1.0
+   },
+   {
+    "theta": 9.0,
+    "light": 0.97
+   },
+   {
+    "theta": 10.0,
+    "light": 0.89
+   },
+   {
+    "theta": 11.0,
+    "light": 0.9
+   },
+   {
+    "theta": 12.0,
+    "light": 0.92
+   },
+   {
+    "theta": 13.0,
+    "light": 0.88
+   },
+   {
+    "theta": 14.0,
+    "light": 0.88
+   },
+   {
+    "theta": 15.0,
+    "light": 0.88
+   },
+   {
+    "theta": 16.0,
+    "light": 0.88
+   },
+   {
+    "theta": 17.0,
+    "light": 0.9
+   },
+   {
+    "theta": 18.0,
+    "light": 0.87
+   },
+   {
+    "theta": 19.0,
+    "light": 0.95
+   },
+   {
+    "theta": 20.0,
+    "light": 1.0
+   },
+   {
+    "theta": 21.0,
+    "light": 1.0
+   },
+   {
+    "theta": 22.0,
+    "light": 1.0
+   },
+   {
+    "theta": 23.0,
+    "light": 1.0
+   },
+   {
+    "theta": 24.0,
+    "light": 1.0
+   },
+   {
+    "theta": 25.0,
+    "light": 1.0
+   },
+   {
+    "theta": 26.0,
+    "light": 1.0
+   },
+   {
+    "theta": 27.0,
+    "light": 1.0
+   },
+   {
+    "theta": 28.0,
+    "light": 1.0
+   },
+   {
+    "theta": 29.0,
+    "light": 1.0
+   },
+   {
+    "theta": 30.0,
+    "light": 1.0
+   },
+   {
+    "theta": 31.0,
+    "light": 1.0
+   },
+   {
+    "theta": 32.0,
+    "light": 1.0
+   },
+   {
+    "theta": 33.0,
+    "light": 1.0
+   },
+   {
+    "theta": 34.0,
+    "light": 1.0
+   }
+  ]
+ },
+ "4.0": {
+  "gaze": [
+   {
+    "gaze": 0.0,
+    "light_in": 1.0,
+    "light_out": 0.0,
+    "light": 1.0,
+    "blur": 0.57
+   },
+   {
+    "gaze": 2.0,
+    "light_in": 1.0,
+    "light_out": 0.0,
+    "light": 1.0,
+    "blur": 0.72
+   },
+   {
+    "gaze": 4.0,
+    "light_in": 1.0,
+    "light_out": 0.0,
+    "light": 1.0,
+    "blur": 1.3
+   },
+   {
+    "gaze": 6.0,
+    "light_in": 1.0,
+    "light_out": 0.0,
+    "light": 1.0,
+    "blur": 2.05
+   },
+   {
+    "gaze": 8.0,
+    "light_in": 0.95,
+    "light_out": 0.0,
+    "light": 0.95,
+    "blur": 2.51
+   },
+   {
+    "gaze": 10.0,
+    "light_in": 0.69,
+    "light_out": 0.0,
+    "light": 0.69,
+    "blur": 2.15
+   },
+   {
+    "gaze": 12.0,
+    "light_in": 0.35,
+    "light_out": 0.53,
+    "light": 0.88,
+    "blur": 1.5
+   },
+   {
+    "gaze": 14.0,
+    "light_in": 0.05,
+    "light_out": 0.85,
+    "light": 0.9,
+    "blur": 1.56
+   },
+   {
+    "gaze": 16.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 1.53
+   },
+   {
+    "gaze": 18.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 1.33
+   },
+   {
+    "gaze": 20.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 1.13
+   },
+   {
+    "gaze": 22.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 1.27
+   },
+   {
+    "gaze": 24.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 1.78
+   },
+   {
+    "gaze": 26.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 2.55
+   },
+   {
+    "gaze": 28.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 3.56
+   },
+   {
+    "gaze": 30.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 4.73
+   },
+   {
+    "gaze": 32.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 5.97
+   },
+   {
+    "gaze": 34.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 7.1
+   },
+   {
+    "gaze": 36.0,
+    "light_in": 0.0,
+    "light_out": 0.89,
+    "light": 0.89,
+    "blur": 6.74
+   },
+   {
+    "gaze": 38.0,
+    "light_in": 0.0,
+    "light_out": 0.55,
+    "light": 0.55,
+    "blur": 4.69
+   },
+   {
+    "gaze": 40.0,
+    "light_in": 0.0,
+    "light_out": 0.21,
+    "light": 0.21,
+    "blur": 2.98
+   },
+   {
+    "gaze": 42.0,
+    "light_in": 0.0,
+    "light_out": 0.0,
+    "light": 0.0,
+    "blur": null
+   },
+   {
+    "gaze": 44.0,
+    "light_in": 0.0,
+    "light_out": 0.0,
+    "light": 0.0,
+    "blur": null
+   }
+  ],
+  "straight": [
+   {
+    "theta": 4.0,
+    "light": 1.0
+   },
+   {
+    "theta": 5.0,
+    "light": 1.0
+   },
+   {
+    "theta": 6.0,
+    "light": 1.0
+   },
+   {
+    "theta": 7.0,
+    "light": 1.0
+   },
+   {
+    "theta": 8.0,
+    "light": 1.0
+   },
+   {
+    "theta": 9.0,
+    "light": 1.0
+   },
+   {
+    "theta": 10.0,
+    "light": 1.0
+   },
+   {
+    "theta": 11.0,
+    "light": 1.0
+   },
+   {
+    "theta": 12.0,
+    "light": 0.95
+   },
+   {
+    "theta": 13.0,
+    "light": 0.9
+   },
+   {
+    "theta": 14.0,
+    "light": 0.9
+   },
+   {
+    "theta": 15.0,
+    "light": 0.9
+   },
+   {
+    "theta": 16.0,
+    "light": 0.88
+   },
+   {
+    "theta": 17.0,
+    "light": 0.88
+   },
+   {
+    "theta": 18.0,
+    "light": 0.59
+   },
+   {
+    "theta": 19.0,
+    "light": 0.71
+   },
+   {
+    "theta": 20.0,
+    "light": 0.84
+   },
+   {
+    "theta": 21.0,
+    "light": 0.95
+   },
+   {
+    "theta": 22.0,
+    "light": 1.0
+   },
+   {
+    "theta": 23.0,
+    "light": 1.0
+   },
+   {
+    "theta": 24.0,
+    "light": 1.0
+   },
+   {
+    "theta": 25.0,
+    "light": 1.0
+   },
+   {
+    "theta": 26.0,
+    "light": 1.0
+   },
+   {
+    "theta": 27.0,
+    "light": 1.0
+   },
+   {
+    "theta": 28.0,
+    "light": 1.0
+   },
+   {
+    "theta": 29.0,
+    "light": 1.0
+   },
+   {
+    "theta": 30.0,
+    "light": 1.0
+   },
+   {
+    "theta": 31.0,
+    "light": 1.0
+   },
+   {
+    "theta": 32.0,
+    "light": 1.0
+   },
+   {
+    "theta": 33.0,
+    "light": 1.0
+   },
+   {
+    "theta": 34.0,
+    "light": 1.0
+   }
+  ]
+ },
+ "10.5": {
+  "gaze": [
+   {
+    "gaze": 0.0,
+    "light_in": 1.0,
+    "light_out": 0.0,
+    "light": 1.0,
+    "blur": 0.57
+   },
+   {
+    "gaze": 2.0,
+    "light_in": 1.0,
+    "light_out": 0.0,
+    "light": 1.0,
+    "blur": 0.72
+   },
+   {
+    "gaze": 4.0,
+    "light_in": 1.0,
+    "light_out": 0.0,
+    "light": 1.0,
+    "blur": 1.3
+   },
+   {
+    "gaze": 6.0,
+    "light_in": 1.0,
+    "light_out": 0.0,
+    "light": 1.0,
+    "blur": 2.05
+   },
+   {
+    "gaze": 8.0,
+    "light_in": 1.0,
+    "light_out": 0.0,
+    "light": 1.0,
+    "blur": 2.83
+   },
+   {
+    "gaze": 10.0,
+    "light_in": 1.0,
+    "light_out": 0.0,
+    "light": 1.0,
+    "blur": 3.63
+   },
+   {
+    "gaze": 12.0,
+    "light_in": 0.79,
+    "light_out": 0.05,
+    "light": 0.85,
+    "blur": 2.88
+   },
+   {
+    "gaze": 14.0,
+    "light_in": 0.47,
+    "light_out": 0.41,
+    "light": 0.88,
+    "blur": 1.94
+   },
+   {
+    "gaze": 16.0,
+    "light_in": 0.13,
+    "light_out": 0.75,
+    "light": 0.88,
+    "blur": 2.6
+   },
+   {
+    "gaze": 18.0,
+    "light_in": 0.0,
+    "light_out": 0.99,
+    "light": 0.99,
+    "blur": 3.7
+   },
+   {
+    "gaze": 20.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 3.06
+   },
+   {
+    "gaze": 22.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 2.25
+   },
+   {
+    "gaze": 24.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 1.47
+   },
+   {
+    "gaze": 26.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 0.93
+   },
+   {
+    "gaze": 28.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 0.57
+   },
+   {
+    "gaze": 30.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 0.59
+   },
+   {
+    "gaze": 32.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 1.2
+   },
+   {
+    "gaze": 34.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 1.87
+   },
+   {
+    "gaze": 36.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 2.63
+   },
+   {
+    "gaze": 38.0,
+    "light_in": 0.0,
+    "light_out": 1.0,
+    "light": 1.0,
+    "blur": 3.44
+   },
+   {
+    "gaze": 40.0,
+    "light_in": 0.0,
+    "light_out": 0.95,
+    "light": 0.95,
+    "blur": 3.63
+   },
+   {
+    "gaze": 42.0,
+    "light_in": 0.0,
+    "light_out": 0.63,
+    "light": 0.63,
+    "blur": 2.48
+   },
+   {
+    "gaze": 44.0,
+    "light_in": 0.0,
+    "light_out": 0.21,
+    "light": 0.21,
+    "blur": 1.34
+   }
+  ],
+  "straight": [
+   {
+    "theta": 4.0,
+    "light": 1.0
+   },
+   {
+    "theta": 5.0,
+    "light": 1.0
+   },
+   {
+    "theta": 6.0,
+    "light": 1.0
+   },
+   {
+    "theta": 7.0,
+    "light": 1.0
+   },
+   {
+    "theta": 8.0,
+    "light": 1.0
+   },
+   {
+    "theta": 9.0,
+    "light": 1.0
+   },
+   {
+    "theta": 10.0,
+    "light": 1.0
+   },
+   {
+    "theta": 11.0,
+    "light": 1.0
+   },
+   {
+    "theta": 12.0,
+    "light": 1.0
+   },
+   {
+    "theta": 13.0,
+    "light": 1.0
+   },
+   {
+    "theta": 14.0,
+    "light": 1.0
+   },
+   {
+    "theta": 15.0,
+    "light": 1.0
+   },
+   {
+    "theta": 16.0,
+    "light": 0.92
+   },
+   {
+    "theta": 17.0,
+    "light": 0.84
+   },
+   {
+    "theta": 18.0,
+    "light": 0.15
+   },
+   {
+    "theta": 19.0,
+    "light": 0.25
+   },
+   {
+    "theta": 20.0,
+    "light": 0.35
+   },
+   {
+    "theta": 21.0,
+    "light": 0.47
+   },
+   {
+    "theta": 22.0,
+    "light": 0.65
+   },
+   {
+    "theta": 23.0,
+    "light": 0.75
+   },
+   {
+    "theta": 24.0,
+    "light": 0.85
+   },
+   {
+    "theta": 25.0,
+    "light": 0.95
+   },
+   {
+    "theta": 26.0,
+    "light": 1.0
+   },
+   {
+    "theta": 27.0,
+    "light": 1.0
+   },
+   {
+    "theta": 28.0,
+    "light": 1.0
+   },
+   {
+    "theta": 29.0,
+    "light": 1.0
+   },
+   {
+    "theta": 30.0,
+    "light": 1.0
+   },
+   {
+    "theta": 31.0,
+    "light": 1.0
+   },
+   {
+    "theta": 32.0,
+    "light": 1.0
+   },
+   {
+    "theta": 33.0,
+    "light": 1.0
+   },
+   {
+    "theta": 34.0,
+    "light": 1.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+# Python (05_analysis_code)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# CAD and slicer scratch files
+*.FCStd1
+*.FCBak
+*.bak
+*.gcode
+*.3mf.bak
+
+# Office lock files
+~$*
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Local environment and secrets
+.env
+.env.*
+
+# Claude Code local settings
+.claude/settings.local.json
