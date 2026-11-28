@@ -1,0 +1,62 @@
+{
+ "passive": {
+  "full moon (0.2 lux)": {
+   "1/30 s": {
+    "electrons": 18.68,
+    "snr": 4.2
+   },
+   "1/8 s": {
+    "electrons": 70.05,
+    "snr": 8.3
+   }
+  },
+  "quarter moon (0.02 lux)": {
+   "1/30 s": {
+    "electrons": 1.87,
+    "snr": 1.1
+   },
+   "1/8 s": {
+    "electrons": 7.01,
+    "snr": 2.5
+   }
+  },
+  "starlight (0.001 lux)": {
+   "1/30 s": {
+    "electrons": 0.16,
+    "snr": 0.1
+   },
+   "1/8 s": {
+    "electrons": 0.58,
+    "snr": 0.5
+   }
+  },
+  "overcast, no moon (0.0001 lux)": {
+   "1/30 s": {
+    "electrons": 0.02,
+    "snr": 0.0
+   },
+   "1/8 s": {
+    "electrons": 0.06,
+    "snr": 0.1
+   }
+  }
+ },
+ "infrared_light_1W_60deg": {
+  "10 m": {
+   "electrons": 571.5,
+   "snr": 23.9
+  },
+  "20 m": {
+   "electrons": 142.9,
+   "snr": 11.9
+  },
+  "50 m": {
+   "electrons": 22.9,
+   "snr": 4.7
+  },
+  "80 m": {
+   "electrons": 8.9,
+   "snr": 2.8
+  }
+ }
+}
