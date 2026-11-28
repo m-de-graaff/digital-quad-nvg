@@ -1,7 +1,9 @@
 # Digital quad night-vision goggle (GPNVG-style, for airsoft) - complete project package
 
 Status on 28 November 2026: **designed and checked on the computer; nothing has been built.**
-Current design: v0.4.1.
+Latest design: v0.5 (two working tubes, bought eyepieces), in `03_design/v0.5/`. The sections
+below describe v0.4.1, the last four-channel design; it is kept unchanged. Why v0.5 exists:
+`docs/design/2026-11-28-v0.5-binocular-first.md`.
 
 ![Render of the v0.4.1 model](04_images/preview_hero.png)
 
@@ -13,6 +15,8 @@ Current design: v0.4.1.
 | `01_research/` | the same notes as Markdown, with the images linked in |
 | `02_shopping_list/` | `shopping_list.xlsx` (all lines, sources, totals) and a one-page summary |
 | `03_design/current_v0.4.1/` | STEP assembly, 12 STL files, `BUILD_NOTES.md`, `report.json` (check results), model source |
+| `03_design/v0.5/` | binocular-first version: model source, STEP, 6 STL files, `BUILD_NOTES.md`, `report.json`, previews |
+| `docs/design/` | design decisions, with the part prices found on 28 November 2026 |
 | `03_design/previous_versions/` | v0.1, v0.2, v0.3 as delivered earlier (reference only) |
 | `04_images/` | renders, cutaways, wiring diagram, clarity charts; older versions in a subfolder |
 | `05_analysis_code/` | the ray tracer and the scripts behind every chart and figure; its README says which script makes which image |
