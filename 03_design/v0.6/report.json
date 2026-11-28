@@ -22,11 +22,11 @@
   "lens envelope to window, core fully forward": 1.15,
   "lens envelope to objective cap": 1.4,
   "camera board to objective-cap spigot, core fully forward": 1.0,
-  "camera board to tube bore": 1.47,
-  "camera board to main spine": 0.5,
+  "camera board to tube bore": 0.42,
+  "camera board to main spine": 0.8,
   "core to objective cap, core fully forward": 0.5,
-  "OLED mast to eyepiece module, core fully back": 0.53,
-  "OLED mast to lens retainer, core fully back": 0.63,
+  "OLED mast to eyepiece module, core fully back": 1.17,
+  "OLED mast to lens retainer, core fully back": 1.43,
   "OLED panel to last eyepiece lens, core fully back": 2.5,
   "OLED panel to body, core fully back": 7.59,
   "driver board to tube bore": 1.41,
@@ -67,7 +67,7 @@
    "type": "sealant"
   },
   "bridge_cover": {
-   "seal": "1 mm closed-cell foam gasket",
+   "seal": "1 mm closed-cell foam gasket (the box is vented: splash-proof from above only)",
    "type": "face",
    "squeeze_pct": 30
   }
@@ -81,15 +81,15 @@
   "control: without cable-exit seal": "leaks (expected)"
  },
  "volume_cm3": {
-  "pod_body": 62.29,
-  "eyepiece_module": 34.86,
+  "pod_body": 63.51,
+  "eyepiece_module": 34.77,
   "objective_cap": 16.88,
-  "core": 9.84,
-  "bridge": 67.43,
-  "bridge_cover": 7.32
+  "core": 9.65,
+  "bridge": 67.08,
+  "bridge_cover": 6.6
  },
  "mass_g": {
-  "printed_if_solid": 466,
+  "printed_if_solid": 467,
   "printed_typical_infill": 336,
   "hardware_estimate": {
    "eyepiece_glass": 156,
@@ -103,13 +103,13 @@
    "ir_led_and_driver": 10,
    "metal_mount_shoe": 15
   },
-  "total_estimate": 743
+  "total_estimate": 744
  },
  "overall_mm": {
-  "width_x": 226.8,
-  "depth_y": 160.6,
+  "width_x": 227.9,
+  "depth_y": 162.1,
   "height_z_without_shoe": 99.7,
-  "pod_length": 153.5,
+  "pod_length": 155.0,
   "tube_dia": 42.0
  },
  "optics": {
@@ -126,7 +126,7 @@
   ],
   "focus_travel_mm": [
    -1.0,
-   3.0
+   4.5
   ],
   "dioptres_per_mm": 3.36,
   "arcmin_per_display_pixel": 1.59,
@@ -144,13 +144,13 @@
   "lip": 29.3,
   "ring_a": 9.92,
   "ring_b": 2.16,
-  "ep_end": 59.62,
+  "ep_end": 59.22,
   "oled": 62.25,
   "plane": 59.0,
   "bulk": 5.0,
   "c": 10.94,
   "foc_neg": 1.0,
-  "foc_pos": 3.0,
+  "foc_pos": 4.5,
   "wall_end": 68.54,
   "spine0": 70.25,
   "drv0": 83.68,
@@ -160,20 +160,20 @@
   "bh1": 135.38,
   "cam_pcb": 138.38,
   "camf": 139.98,
-  "front": 153.98,
-  "spig0": 143.98,
+  "front": 155.48,
+  "spig0": 145.48,
   "lens_front": 167.98,
-  "win0": 172.08,
-  "win1": 174.68,
-  "clip1": 176.08,
-  "cap_front": 178.48,
+  "win0": 173.58,
+  "win1": 176.18,
+  "clip1": 177.58,
+  "cap_front": 179.98,
   "lock": 131.88,
   "tslot0": 125.08,
   "tslot1": 137.18,
   "rib0": 70.0,
-  "rib1": 143.48,
+  "rib1": 144.98,
   "wire_s": 84.0,
-  "cap_screw": 151.28
+  "cap_screw": 152.78
  },
  "params": {
   "ipd": 64.0,
@@ -197,10 +197,10 @@
   "drv_pcb": 1.6,
   "drv_comp": 4.0,
   "drv_z": 8.0,
-  "cam_pcb_w": 25.0,
-  "cam_pcb_h": 24.0,
-  "cam_hole_x": 21.0,
-  "cam_hole_z": 12.5,
+  "cam_pcb_w": 26.0,
+  "cam_pcb_h": 26.0,
+  "cam_hole_x": 22.0,
+  "cam_hole_z": 22.0,
   "cam_len": 7.1,
   "lens_len": 28.0,
   "lens_dia": 22.0,

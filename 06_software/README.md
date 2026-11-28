@@ -10,8 +10,9 @@ life-size.
 ## Setup per Pi
 
 1. Raspberry Pi OS Lite (no desktop). Update it first.
-2. In `/boot/firmware/config.txt`: `camera_auto_detect=0` and `dtoverlay=imx462,clock-frequency=37125000`
-   (the clock value depends on the camera board; 74250000 on some).
+2. In `/boot/firmware/config.txt`: `camera_auto_detect=0` and `dtoverlay=imx462,clock-frequency=37125000`.
+   These are the lines Kurokesu documents for its IMX462 board on a Pi Zero 2 W; their page lists
+   1920 x 1080 and 1280 x 720 at 60 pictures per second. Other makers' boards use other values.
 3. Add `video=HDMI-A-1:1024x768@60` to `/boot/firmware/cmdline.txt`.
 4. Copy `nvg-channel.sh` to `/usr/local/bin/`, `nvg-channel.service` to `/etc/systemd/system/`,
    and `nvg-channel.conf.example` to `/boot/firmware/nvg-channel.conf`. Enable the service.

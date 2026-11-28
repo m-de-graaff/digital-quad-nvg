@@ -49,7 +49,7 @@ P = dict(
     ep_dia=24.0, ep_n=3, ep_fd=41.0, ep_ct=10.25, ep_gap=0.5, ep_R1=28.32, ep_R3=175.53, ep_ring_ri=10.9,
     ep_efl=17.24, ep_bfl=3.5, ep_clear=22.5,
     drv_w=30.0, drv_l=31.0, drv_pcb=1.6, drv_comp=4.0, drv_z=8.0,  # [A] HDMI driver board, scaled from the seller's photo; lies flat above the axis
-    cam_pcb_w=25.0, cam_pcb_h=24.0, cam_hole_x=21.0, cam_hole_z=12.5,   # [A] IMX462 board in the Raspberry Pi camera format
+    cam_pcb_w=26.0, cam_pcb_h=26.0, cam_hole_x=22.0, cam_hole_z=22.0,   # [V] Kurokesu 462M-CSI-M12: 26 x 26 board, four M2 holes on a 22 mm square
     cam_len=7.1,                                                  # camera bulkhead + 3 mm standoffs + board
     lens_len=28.0, lens_dia=22.0,                                 # envelope for the M12 holder and an 8 mm (0.39") or 6 mm (0.5") lens
     win_dia=30.0, win_t=2.5,
@@ -60,6 +60,7 @@ P = dict(
     pi_l=65.0, pi_w=30.0, pi_hole_l=58.0, pi_hole_w=23.0,         # [V] Raspberry Pi Zero 2 W mechanical drawing
     **_D,
 )
+P.update(json.loads(os.environ.get("NVG_OVERRIDE", "{}")))      # used by the tolerance runs (tolerance.py)
 TOE, HALF = P["toe_deg"], P["toe_deg"] / 2.0
 RI = P["r_body"] - P["wall"]                       # tube bore radius (18.8)
 BX, BY = sin(radians(HALF)), cos(radians(HALF))    # seam bisector direction
@@ -79,12 +80,12 @@ class S:
     lip = ep0 + sag(P["ep_R1"], P["ep_clear"] / 2) - 0.03           # seat of the first lens
     ring_a = P["ep_ct"] - sag(P["ep_R3"], P["ep_ring_ri"]) + 0.01   # where a spacer ring starts behind a lens vertex
     ring_b = sag(P["ep_R1"], P["ep_ring_ri"]) - 0.02                # where it ends in front of the next lens
-    ep_end = ep_last - P["ep_ct"] + ring_a + 1.2                    # end of the lens retainer
+    ep_end = ep_last - P["ep_ct"] + ring_a + 0.8                    # end of the lens retainer
     oled = ep_last + P["ep_bfl"]                                    # OLED active face (nominal focus)
     plane = ep0 + 32.0                                              # rear flange plane (distance along the bisector)
     bulk = 5.0                                                      # rear wall thickness of the pod body
     c = plane * tan(radians(HALF))
-    foc_neg, foc_pos = 1.0, 3.0
+    foc_neg, foc_pos = 1.0, 4.5                                     # the gap to the display depends on the real lenses (2.5 to 8 mm covered)
     wall_end = (plane + bulk) / cos(radians(HALF)) + 18.6 * tan(radians(HALF))    # where the slanted rear wall ends, seen along a tube
     spine0 = max(oled + 8.0, wall_end + 0.5)
     # the flat driver boards of the two tubes of a pod must not meet at the seam: start them where the tubes have separated enough
@@ -94,7 +95,7 @@ class S:
     bh0, bh1 = cam0, cam0 + 2.5                                     # camera bulkhead on the core
     cam_pcb = bh1 + 3.0                                             # rear face of the camera board
     camf = cam0 + P["cam_len"]                                      # front face of the camera board
-    front = camf + 14.0
+    front = camf + 15.5
     spig0 = front - 10.0
     lens_front = camf + P["lens_len"]
     win0 = lens_front + foc_pos + 1.1
@@ -121,7 +122,7 @@ SEALS = dict(   # O-ring glands: cross-section, gland depth -> squeeze
     eyepiece_module=dict(oring="2.0 mm cord", cs=2.0, gland=1.5, kind="face"),
     focus_lock_screw=dict(oring="3 x 1.5", cs=1.5, gland=1.1, kind="under screw head"),
     cable_exit=dict(oring="silicone sealant around the ribbons", cs=0, gland=0, kind="sealant"),
-    bridge_cover=dict(oring="1 mm closed-cell foam gasket", cs=1.0, gland=0.7, kind="face"),
+    bridge_cover=dict(oring="1 mm closed-cell foam gasket (the box is vented: splash-proof from above only)", cs=1.0, gland=0.7, kind="face"),
 )
 
 
@@ -384,8 +385,8 @@ def build_core():
     zb, t = P["drv_z"], P["drv_pcb"] / 2 + 0.15
     top = zb + 2.5
     parts = [
-        box(-mw, mw, so - 1, so + 4, -9.8, oh - 1.4),                            # OLED mast (reaches through the rear wall); open above for the flex
-        box(-4.5, 4.5, so - 1, S.drv0, -13.4, -9.8),                             # rear spine
+        box(-mw, mw, so - 0.6, so + 4, -9.8, oh - 1.4),                            # OLED mast (reaches through the rear wall); open above for the flex
+        box(-4.5, 4.5, so + 0.5, S.drv0, -13.4, -9.8),                             # rear spine
         box(-8.0, 8.0, S.spine0, e1, -19.5, -12.5),                              # main spine
         box(-12.5, 12.5, S.drv0 - 2.5, S.drv0 + 1.5, -12.6, top),                # goalposts that hold the driver board by its ends
         box(-13.5, 13.5, S.drv1 - 1.5, S.drv1 + 2.5, -12.6, top),
@@ -394,12 +395,13 @@ def build_core():
     ]
     core = fuse(*parts).intersect(core_env())
     tools = [
-        box(-aw, aw, so - 1.1, so + 0.1, -ah, ah), box(-ow, ow, so, so + 4.1, -oh, oh + 4.0),  # OLED window + pocket (open upwards for the flex)
+        box(-aw, aw, so - 0.7, so + 0.1, -ah, ah), box(-ow, ow, so, so + 4.1, -oh, oh + 4.0),  # OLED window + pocket (open upwards for the flex)
         box(-9.0, 9.0, S.drv0 - 2.6, S.drv1 + 2.6, -9.5, 30),                                 # passage between the posts (flex, HDMI plug, ribbons)
         box(-15.3, 15.3, S.drv0 - 0.15, S.drv1 + 0.15, zb - t, zb + t),                       # board slot
         box(-1.65, 1.65, 30, 200, -20.5, -16.9),                                              # key groove
         box(-1.65, 1.65, S.tslot0, S.tslot1, -17.0, -15.3), box(-2.85, 2.85, S.tslot0, S.tslot1, -15.4, -9.6),   # T-slot, M3 square nut
         box(-8.0, 8.0, S.bh0 - 0.1, S.bh1 + 0.1, -11.0, 8.0),                                 # window for the camera ribbon
+        box(-13.4, 13.4, S.bh1 + 0.01, 300, -13.8, 0),                                        # relief in the spine under the camera board
     ]
     tools += [ycyl(0.8, S.bh0 - 0.1, S.bh1 + 0.1, x, z) for x, z in CAM_HOLES]                # M2 screws cut their own thread
     return cut(core, *tools)
@@ -423,7 +425,7 @@ def core_assembly():
     oh = P["oled_h"] / 2
     out = {}
     out["core"] = (build_core(), "core")
-    # --- camera board (IMX462, Raspberry Pi camera format) with M12 holder and lens
+    # --- camera board (IMX462, 26 x 26 mm) with M12 holder and lens
     hw, hh = P["cam_pcb_w"] / 2, P["cam_pcb_h"] / 2
     out["cam_pcb"] = (box(-hw, hw, cp, cf, -hh, hh), "pcb")
     out["cam_conn"] = (box(-6.5, 6.5, cp - 2.6, cp, -11.5, -7.5), "beige")                     # ribbon connector on the back
@@ -440,8 +442,9 @@ def core_assembly():
     out["drv_zif"] = (box(-8.5, 8.5, d0 + 0.6, d0 + 4.6, zb + pt, zb + pt + 2.0), "beige")
     out["drv_hdmi"] = (box(-3.3, 3.3, S.drv1 - 7.6, S.drv1 - 0.1, zb + pt, zb + pt + 3.1), "metal")
     out["drv_chips"] = (fuse(box(-5, 5, d0 + 9, d0 + 19, zb + pt, zb + pt + 1.4), box(6.5, 11, d0 + 10, d0 + 16, zb + pt, zb + pt + 2.5)), "chip")
-    out["drv_keepout"] = (fuse(box(-11.5, 11.5, d0 + 1.5, d0 + 29.5, zb + pt, zb + pt + P["drv_comp"]),
-                               box(-11.5, 11.5, d0 + 1.5, d0 + 29.5, zb - pt - 1.5, zb - pt)), "hidden")
+    ke = d0 + P["drv_l"] - 1.5
+    out["drv_keepout"] = (fuse(box(-11.5, 11.5, d0 + 1.5, ke, zb + pt, zb + pt + P["drv_comp"]),
+                               box(-11.5, 11.5, d0 + 1.5, ke, zb - pt - 1.5, zb - pt)), "hidden")
     out["hdmi_plug"] = (box(-6.0, 6.0, S.drv1 - 0.1, S.drv1 + 17.0, zb - 1.2, zb + 5.8), "blackwire")   # head of a flat HDMI ribbon
     # --- OLED module and its flex (leaves the panel upwards, folds forward into the connector)
     out["oled"] = (box(-P["oled_w"] / 2, P["oled_w"] / 2, so, so + P["oled_t"], -oh, oh), "chip")
@@ -532,10 +535,12 @@ def build_bridge(ipd):
     px, py, _ = pi_positions()[0]
     pi_holes = [(px + P["pi_w"] / 2 + sxx * P["pi_hole_w"] / 2, py + P["pi_l"] / 2 + syy * P["pi_hole_l"] / 2) for sxx in (-1, 1) for syy in (-1, 1)]
     tools += [zcyl(P["m25_pilot"] / 2, zt + bh - roof - 0.1, zt + bh - 1.2, x, y) for x, y in pi_holes]   # the Pi stack hangs from the roof on M2.5 screws
+    tools += [box(x - 1.1, x + 1.1, by0 - 0.1, by0 + bw + 0.1, zt + bh - roof - 10.0, zt + bh - roof - 2.0) for x in (-12, -6, 0, 6, 12)]   # warm air out, high on the rear wall
     bridge = cut(body, *tools)
 
     cover = cq.Workplane("XY").box(2 * hw, by1 - by0, 2).edges("|Z").chamfer(3).val().translate(V(0, (by0 + by1) / 2, zt - 1.1))
-    cover = cut(cover, *[zcyl(P["m25_clear"] / 2, zt - 4, zt + 1, x, y) for x, y in cover_pts])
+    cover = cut(cover, *[zcyl(P["m25_clear"] / 2, zt - 4, zt + 1, x, y) for x, y in cover_pts],
+                *[box(x - 1.0, x + 1.0, by0 + 14.0, by0 + 44.0, zt - 4, zt + 1) for x in (-15, -9, -3, 3, 9, 15)])       # cool air in from below
 
     ex = {}
     ex["bridge"] = (bridge, "tan2")
