@@ -1,0 +1,10 @@
+# Copy to /boot/firmware/nvg-channel.conf on each Pi and edit. One file per channel.
+CROP_W=1335        # 0.39" display + 8 mm lens. For the 0.5" display + 6 mm lens: 1335
+CROP_H=987         #                                                              961
+SHIFT_X=0          # move the picture sideways, in sensor pixels (1 pixel is about 1.2 arc-minutes)
+SHIFT_Y=0
+FPS=60             # 30 or lower lets the camera expose longer in the dark
+GAIN_MAX=0         # 0 = automatic
+SHUTTER_US=0       # 0 = automatic; 125000 = 1/8 s for very dark scenes (smeary)
+HFLIP=0
+VFLIP=1            # the display is mounted flex-up in v0.6, so the picture is turned over

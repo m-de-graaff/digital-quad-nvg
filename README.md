@@ -1,9 +1,10 @@
 # Digital quad night-vision goggle (GPNVG-style, for airsoft) - complete project package
 
 Status on 28 November 2026: **designed and checked on the computer; nothing has been built.**
-Latest design: v0.5 (two working tubes, bought eyepieces), in `03_design/v0.5/`. The sections
-below describe v0.4.1, the last four-channel design; it is kept unchanged. Why v0.5 exists:
-`docs/design/2026-11-28-v0.5-binocular-first.md`.
+Latest design: v0.6 (four working tubes, digital video), in `03_design/v0.6/`; start with
+`docs/design/2026-11-28-v0.6-digital-quad.md` and `03_design/v0.6/BENCH_TEST.md`. v0.5 (two working
+tubes, bought eyepieces) is the simpler, lighter fallback. The sections below describe v0.4.1, the
+first four-channel design. All three are kept unchanged in their folders.
 
 ![Render of the v0.4.1 model](04_images/preview_hero.png)
 
@@ -16,6 +17,8 @@ below describe v0.4.1, the last four-channel design; it is kept unchanged. Why v
 | `02_shopping_list/` | `shopping_list.xlsx` (all lines, sources, totals) and a one-page summary |
 | `03_design/current_v0.4.1/` | STEP assembly, 12 STL files, `BUILD_NOTES.md`, `report.json` (check results), model source |
 | `03_design/v0.5/` | binocular-first version: model source, STEP, 6 STL files, `BUILD_NOTES.md`, `report.json`, previews |
+| `03_design/v0.6/` | digital quad: model source, STEP, STL files, `BUILD_NOTES.md`, `BENCH_TEST.md`, `report.json`, previews; `variant_0.5in/` for the larger display |
+| `06_software/` | sketch of the Raspberry Pi set-up for one channel (never run on hardware) |
 | `docs/design/` | design decisions, with the part prices found on 28 November 2026 |
 | `03_design/previous_versions/` | v0.1, v0.2, v0.3 as delivered earlier (reference only) |
 | `04_images/` | renders, cutaways, wiring diagram, clarity charts; older versions in a subfolder |
