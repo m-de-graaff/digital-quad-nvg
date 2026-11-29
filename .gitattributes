@@ -16,3 +16,5 @@
 
 # Generated single-file report with embedded images: keep it out of diffs
 research_report.html -diff
+*.sh text eol=lf
+*.service text eol=lf

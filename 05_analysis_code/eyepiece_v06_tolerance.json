@@ -1,0 +1,131 @@
+{
+ "stand-in used in the CAD (BAF10/SF10 catalogue lens, scaled)": {
+  "efl": 17.24,
+  "gap_to_display": 3.5,
+  "stack_length": 31.75,
+  "0.39": {
+   "half_fov": 12.9,
+   "blur_centre": 0.43,
+   "blur_edge": 3.0,
+   "edge_light": 100,
+   "fringe": 2.73
+  },
+  "0.5": {
+   "half_fov": 16.4,
+   "blur_centre": 0.43,
+   "blur_edge": 2.98,
+   "edge_light": 100,
+   "fringe": 2.79
+  }
+ },
+ "SSK8/SF56 catalogue lens, scaled, thick enough for 24 mm": {
+  "efl": 17.06,
+  "gap_to_display": 5.29,
+  "stack_length": 28.42,
+  "0.39": {
+   "half_fov": 13.1,
+   "blur_centre": 0.51,
+   "blur_edge": 3.38,
+   "edge_light": 100,
+   "fringe": 2.46
+  },
+  "0.5": {
+   "half_fov": 16.6,
+   "blur_centre": 0.51,
+   "blur_edge": 3.57,
+   "edge_light": 100,
+   "fringe": 2.53
+  }
+ },
+ "generic K9/ZF2 doublet, equi-convex crown": {
+  "efl": 18.26,
+  "gap_to_display": 1.0,
+  "stack_length": 35.5,
+  "0.39": {
+   "half_fov": 12.2,
+   "blur_centre": 0.3,
+   "blur_edge": 3.89,
+   "edge_light": 100,
+   "fringe": 2.86
+  },
+  "0.5": {
+   "half_fov": 15.5,
+   "blur_centre": 0.3,
+   "blur_edge": 5.14,
+   "edge_light": 100,
+   "fringe": 2.81
+  }
+ },
+ "generic K9/F2 doublet, equi-convex crown": {
+  "efl": 18.37,
+  "gap_to_display": -2.23,
+  "stack_length": 40.0,
+  "0.39": {
+   "half_fov": 12.2,
+   "blur_centre": 0.51,
+   "blur_edge": 7.54,
+   "edge_light": 100,
+   "fringe": 4.69
+  },
+  "0.5": {
+   "half_fov": 15.4,
+   "blur_centre": 0.51,
+   "blur_edge": 11.23,
+   "edge_light": 100,
+   "fringe": 5.13
+  }
+ },
+ "stand-in, focal length 5 % short (39 mm)": {
+  "efl": 16.42,
+  "gap_to_display": 3.31,
+  "stack_length": 30.25,
+  "0.39": {
+   "half_fov": 13.6,
+   "blur_centre": 0.5,
+   "blur_edge": 3.15,
+   "edge_light": 100,
+   "fringe": 2.66
+  },
+  "0.5": {
+   "half_fov": 17.2,
+   "blur_centre": 0.5,
+   "blur_edge": 3.34,
+   "edge_light": 100,
+   "fringe": 2.5
+  }
+ },
+ "stand-in, focal length 5 % long (43 mm)": {
+  "efl": 18.07,
+  "gap_to_display": 3.69,
+  "stack_length": 33.25,
+  "0.39": {
+   "half_fov": 12.4,
+   "blur_centre": 0.38,
+   "blur_edge": 2.93,
+   "edge_light": 100,
+   "fringe": 2.98
+  },
+  "0.5": {
+   "half_fov": 15.7,
+   "blur_centre": 0.38,
+   "blur_edge": 2.89,
+   "edge_light": 100,
+   "fringe": 2.98
+  }
+ },
+ "spread": {
+  "efl": [
+   16.42,
+   18.37
+  ],
+  "gap_to_display": [
+   -2.23,
+   5.29
+  ],
+  "stack_length": [
+   28.42,
+   40.0
+  ],
+  "worst_edge_blur": 11.23
+ }
+}

@@ -1,0 +1,11 @@
+[Unit]
+Description=NVG channel (camera to HDMI)
+After=multi-user.target
+
+[Service]
+ExecStart=/usr/local/bin/nvg-channel.sh
+Restart=always
+RestartSec=1
+
+[Install]
+WantedBy=multi-user.target

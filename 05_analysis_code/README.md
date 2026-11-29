@@ -7,6 +7,9 @@ Python 3 with numpy and matplotlib. Run from this folder.
 | `optics.py` | small sequential ray tracer; compares eyepiece types | `optics.json` |
 | `stock.py`, `stock2.py` | eyepieces built from two catalogue achromats with published prescriptions | `stock.json`, `stock2.json` |
 | `final_optics.py` | every optical figure quoted for the chosen eyepiece, camera match, glance simulation | `final_optics.json` |
+| `eyepiece_v06.py` | v0.6 eyepiece (three 24 x 41 mm achromats, stand-in prescription) for both display sizes | `eyepiece_v06.json` |
+| `eyepiece_v06_tolerance.py` | the same eyepiece traced with six plausible lens shapes: how much the unknown prescription matters | `eyepiece_v06_tolerance.json` |
+| `low_light.py` | rough photon budget for one v0.6 channel, with and without the infrared light | `low_light.json` |
 | `charts.py` | draws the two clarity charts from the JSON files | `clarity_*.png` |
 | `search.py`, `asbuilt.py`, `flattener.py`, `gaze.py` | earlier steps: generic-lens search, aperture check, field-flattener test, first glance model. Kept as a record; they describe the superseded 45 mm lens design | their `.json` |
 
