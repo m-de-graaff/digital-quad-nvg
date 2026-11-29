@@ -7,4 +7,4 @@ FPS=60             # 30 or lower lets the camera expose longer in the dark
 GAIN_MAX=0         # 0 = automatic
 SHUTTER_US=0       # 0 = automatic; 125000 = 1/8 s for very dark scenes (smeary)
 HFLIP=0
-VFLIP=1            # the display is mounted flex-up in v0.6, so the picture is turned over
+VFLIP=1            # the display is mounted flex-up, so the picture is turned over
