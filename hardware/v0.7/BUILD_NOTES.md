@@ -68,8 +68,8 @@ Both versions give the same result:
 
 The model is rebuilt and every check rerun with each uncertain size pushed to the ends of what
 is plausible: the same nine cases as v0.6 (driver board size and height, camera board, camera
-lens, eyepiece gap, display thickness). Results are in the two JSON files; the summary is in
-`docs/design/2026-11-29-v0.7-restyle.md`.
+lens, eyepiece gap, display thickness). All nine pass for both display sizes. The tightest is the
+driver board with 6 mm tall parts, with 0.06 mm left.
 
 ## Assumed, not measured
 
