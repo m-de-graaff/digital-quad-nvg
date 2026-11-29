@@ -64,7 +64,7 @@ Four identical channels, one 5 V feed. Prices are in `02_shopping_list/`.
 ## Housing
 - Two one-piece pods, two eyepiece modules, four objective caps, four slide-in electronics
   cores, four camera collars, spacer rings, bridge and cover. Seven seals. See
-  `03_design/current_v0.4.1/BUILD_NOTES.md`.
+  `03_design/v0.4.1/BUILD_NOTES.md`.
 
 ![Pod cut open, and section with the seven seals](../04_images/preview_internals.png)
 

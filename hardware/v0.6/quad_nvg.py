@@ -18,7 +18,7 @@ Architecture (four working channels)
 Video chain per channel: IMX462 camera -> CSI ribbon -> Pi Zero 2 W -> HDMI ribbon -> driver board -> micro-OLED.
 The pictures are lined up in software (crop window per channel), so there are no aiming screws.
 
-Derived from v0.4.1 (03_design/current_v0.4.1/quad_nvg.py), which is left untouched.
+Derived from v0.4.1 (archive/v0.4.1/03_design/v0.4.1/quad_nvg.py), which is left untouched.
 
 Run:  python3 quad_nvg.py [output_dir]            0.39" displays (default)
       NVG_DISPLAY=0.5 python3 quad_nvg.py out_0.5  0.5" displays (wider view, costs more)

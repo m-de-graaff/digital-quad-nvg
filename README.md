@@ -1,51 +1,45 @@
-# Digital quad night-vision goggle (GPNVG-style, for airsoft) - complete project package
+# Digital quad night-vision goggle (GPNVG-style, for airsoft)
 
-Status on 28 November 2026: **designed and checked on the computer; nothing has been built.**
-Latest design: v0.6 (four working tubes, digital video), in `03_design/v0.6/`; start with
-`docs/design/2026-11-28-v0.6-digital-quad.md` and `03_design/v0.6/BENCH_TEST.md`. v0.5 (two working
-tubes, bought eyepieces) is the simpler, lighter fallback. The sections below describe v0.4.1, the
-first four-channel design. All three are kept unchanged in their folders.
+**Active design: v0.6.** Four working tubes, digital video. It is designed and checked on the
+computer; nothing has been bought, printed or measured.
 
-![Render of the v0.4.1 model](04_images/preview_hero.png)
+![Front view of the v0.6 model](hardware/v0.6/preview_front.png)
 
-## What is in here
+## Where things are
 
-| Folder | Contents |
-|---|---|
-| `research_report.html` | all research notes in one file with every image embedded; opens in any browser |
-| `01_research/` | the same notes as Markdown, with the images linked in |
-| `02_shopping_list/` | `shopping_list.xlsx` (all lines, sources, totals) and a one-page summary |
-| `03_design/current_v0.4.1/` | STEP assembly, 12 STL files, `BUILD_NOTES.md`, `report.json` (check results), model source |
-| `03_design/v0.5/` | binocular-first version: model source, STEP, 6 STL files, `BUILD_NOTES.md`, `report.json`, previews |
-| `03_design/v0.6/` | digital quad: model source, STEP, STL files, `BUILD_NOTES.md`, `BENCH_TEST.md`, `report.json`, previews; `variant_0.5in/` for the larger display |
-| `06_software/` | sketch of the Raspberry Pi set-up for one channel (never run on hardware) |
-| `docs/design/` | design decisions, with the part prices found on 28 November 2026 |
-| `03_design/previous_versions/` | v0.1, v0.2, v0.3 as delivered earlier (reference only) |
-| `04_images/` | renders, cutaways, wiring diagram, clarity charts; older versions in a subfolder |
-| `05_analysis_code/` | the ray tracer and the scripts behind every chart and figure; its README says which script makes which image |
-
-## The design in ten lines
-- Four channels: 8 mm lens -> analog low-light camera -> composite video -> 0.5" micro-OLED -> three-lens eyepiece.
-- View: 31.7 x 23.5 deg per tube, about 80 x 23.5 deg in total (real goggle: 97 x 40 deg).
-- Sharpness: about 20/70 vision, limited by composite video; the eyepiece is better than that.
-- Tubes 24 deg apart, axes crossing 5 mm behind the eye pupil.
-- Each camera on three aiming screws so the four pictures can be lined up.
-- Sealed: one-piece pods, seven seals, potted cable exits.
-- One 5 V feed, about 1.4 A.
-- 228 mm wide, 135 mm long, estimated 553 g without battery.
-- Parts cost: about $1,160 to $3,290 depending mainly on displays and eyepiece lenses.
-- IPD adjustable 56-74 mm; focus by sliding each electronics core.
+| Folder | Contents | State |
+|---|---|---|
+| `hardware/v0.6/` | housing model (`quad_nvg.py`), STEP, STL files, check results, `BUILD_NOTES.md`, `BENCH_TEST.md`; `variant_0.5in/` for the larger display | active |
+| `software/` | Raspberry Pi set-up for one channel | active, never run on hardware |
+| `analysis/` | ray trace of the v0.6 eyepiece and the low-light estimate | active |
+| `docs/design/` | why v0.6 looks the way it does, expected performance, parts and prices | active |
+| `archive/` | v0.5, v0.4.1 and v0.1 to v0.3, each as it was left | reference only |
 
 ## Read first
-1. `01_research/04_risks_and_open_questions.md` - what is proven and what is not.
-2. `03_design/current_v0.4.1/BUILD_NOTES.md` - how to build, focus and align it.
-3. `02_shopping_list/shopping_list.md` - what to buy first for one test channel.
 
-## Decisions still open
-- Tube angle: 24 deg (cleaner seam, about 80 deg) or 28.5 deg (the real goggle's splay, 89 deg, visible seam).
-- Video chain: analog (about 20/70) or digital (about 20/35, different electronics).
-- Eyepiece lenses: catalogue (known prescription, about $1,000 more) or generic.
+1. `docs/design/2026-11-28-v0.6-digital-quad.md`: what v0.6 is, what it should do, what is unknown.
+2. `hardware/v0.6/BENCH_TEST.md`: the one-channel test to run before buying four of anything.
+3. `hardware/v0.6/BUILD_NOTES.md`: what is checked, what is assumed, print list.
 
-## About the research notes
-The first two research rounds were given as chat answers. The notes here were rewritten and
-re-sourced on 27-28 November 2026; every link in them was found in that session. Prices move.
+## v0.6 in short
+
+- Per tube: 8 mm lens, IMX462 camera, Raspberry Pi Zero 2 W, HDMI, 0.39" micro-OLED, three-lens eyepiece.
+- View: 27 x 20 deg per tube, 69 x 20 deg in total (real goggle: 97 x 40 deg).
+- Sharpness: about 20/30 to 20/35 in the centre, on paper.
+- 744 g without battery, 228 mm wide, pods 155 mm long.
+- Parts: about EUR 1,380. One bench channel: about EUR 330.
+
+## Next step
+
+Buy three of the eyepiece lenses (about EUR 42) and measure the centre thickness of one. That is
+test 0 in `BENCH_TEST.md`, and it decides whether the eyepiece works.
+
+## Open decisions
+
+- Display size: 0.39" (in budget) or 0.5" (wider view, about EUR 290 over budget).
+- Camera: Kurokesu 462M (EUR 108, no filter, standard driver) or Arducam B0444 (EUR 55, filter to remove, own driver).
+
+## Rules for this repository
+
+- A new version goes in a new folder (`hardware/v0.7/`). The version it replaces moves to `archive/`.
+- Archived versions are not edited.

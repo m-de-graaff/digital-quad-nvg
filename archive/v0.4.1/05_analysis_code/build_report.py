@@ -7,7 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..")
 DOCS = ["README.md", "01_research/01_real_gpnvg_reference.md", "01_research/02_components.md", "01_research/03_image_clarity.md",
         "01_research/04_risks_and_open_questions.md", "01_research/05_design_history.md", "02_shopping_list/shopping_list.md",
-        "03_design/current_v0.4.1/BUILD_NOTES.md"]
+        "03_design/v0.4.1/BUILD_NOTES.md"]
 CSS = """body{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;max-width:980px;margin:32px auto;padding:0 20px;color:#191919;line-height:1.5}
 h1{border-bottom:2px solid #ddd;padding-bottom:6px;margin-top:56px}h2{margin-top:32px}img{max-width:100%;height:auto;border:1px solid #e6e6e6}
 table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #d0d0d0;padding:5px 9px;text-align:left;vertical-align:top}th{background:#f3f3f3}

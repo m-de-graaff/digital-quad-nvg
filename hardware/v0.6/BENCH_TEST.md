@@ -12,7 +12,7 @@ camera (mono, no filter), 1 M12 lens 8 mm, 1 microSD card, 1 HDMI ribbon (mini t
 
 | # | Question | How | Pass |
 |---|---|---|---|
-| 0 | Are the eyepiece lenses thin enough? (Do this first: it costs EUR 42 and decides the eyepiece.) | Measure the centre thickness of one lens with callipers | 10 mm or less. Thicker lenses cannot focus on the display as a stack of three (`05_analysis_code/eyepiece_v06_tolerance.py`) |
+| 0 | Are the eyepiece lenses thin enough? (Do this first: it costs EUR 42 and decides the eyepiece.) | Measure the centre thickness of one lens with callipers | 10 mm or less. Thicker lenses cannot focus on the display as a stack of three (`analysis/eyepiece_v06_tolerance.py`) |
 | 1 | Do the parts match the model? | Measure every row of the "Assumed" table in `BUILD_NOTES.md` | Each within 0.5 mm, or the parameter is changed and the checks rerun |
 | 2 | Does the display run from the Pi? | HDMI ribbon plus 5 V to the driver board's own power pins (the design always wires this) | Steady picture for 10 minutes |
 | 3 | What is the eyepiece focal length? | Stack the three lenses in a printed tube, focus a distant light onto paper, measure lens-to-paper | Gap of 2.5 to 8 mm (the range the core's travel covers); note the value |
