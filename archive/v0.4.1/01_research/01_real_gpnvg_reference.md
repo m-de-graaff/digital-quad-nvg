@@ -44,7 +44,7 @@ without mount parts). The DIY model was compared against 231 mm width and 104 mm
 
 ![Four views of the v0.4.1 model with dimensions](../04_images/preview_views.png)
 
-*The DIY model next to the real goggle's width and height. Made by `03_design/current_v0.4.1/render.py`.*
+*The DIY model next to the real goggle's width and height. Made by `03_design/v0.4.1/render.py`.*
 
 ## Sources
 - L3Harris GPNVG spec sheet: https://l3harris.com/sites/default/files/2025-01/cs-ivs-white-phosphor-ground-panoramic-night-vision-gpnvg-spec-sheet.pdf

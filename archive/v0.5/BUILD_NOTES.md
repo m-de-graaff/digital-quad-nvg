@@ -2,8 +2,8 @@
 
 Four-tube GPNVG-style housing in which the two inner tubes work and the two outer tubes are
 empty shells for now. **Nothing has been printed, wired or looked through.** The reasons for
-this version are in `docs/design/2026-11-28-v0.5-binocular-first.md`. v0.4.1 is unchanged in
-`../current_v0.4.1/`.
+this version are in `DESIGN_NOTE.md`. v0.4.1 is unchanged in
+`../v0.4.1/03_design/v0.4.1/`.
 
 ![Front view of the v0.5 model](preview_front.png)
 

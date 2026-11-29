@@ -16,7 +16,7 @@ Architecture
                   key rib; one screw from below locks it = coarse focus (the ocular does the fine focus)
   bridge          IPD slots, junction pocket with the power socket
 
-Derived from the v0.4.1 model (03_design/current_v0.4.1/quad_nvg.py), which is left untouched.
+Derived from the v0.4.1 model (archive/v0.4.1/03_design/v0.4.1/quad_nvg.py), which is left untouched.
 
 Run:  python3 binocular_nvg.py [output_dir]
 """

@@ -1,7 +1,7 @@
 # Digital NVG housing - v0.6 (four working tubes, digital video)
 
 **Nothing has been printed, wired or looked through.** Reasons and expected performance are in
-`docs/design/2026-11-28-v0.6-digital-quad.md`. v0.4.1 and v0.5 are unchanged in their folders.
+`docs/design/2026-11-28-v0.6-digital-quad.md`. v0.4.1 and v0.5 are unchanged in `archive/`.
 
 ![Front view of the v0.6 model](preview_front.png)
 
