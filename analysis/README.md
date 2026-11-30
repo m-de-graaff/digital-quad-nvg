@@ -12,4 +12,4 @@ Python 3 with numpy. Run from this folder.
 `optics.py` is a copy of the one in `archive/v0.4.1/05_analysis_code/`, where the scripts for the
 older designs are kept.
 
-The housing model and its checks are in `hardware/v0.7/`.
+The housing model and its checks are in `hardware/v0.8/`.
