@@ -1,0 +1,92 @@
+{
+ "nominal": {
+  "all_parts_valid": true,
+  "worst_overlap_mm3": 0.0,
+  "overlaps": {},
+  "cores_slide_in": true,
+  "sealed": true,
+  "smallest_clearance_mm": 0.4,
+  "pod_length_mm": 149.0,
+  "pass": true
+ },
+ "driver board 28 x 28": {
+  "all_parts_valid": true,
+  "worst_overlap_mm3": 0.0,
+  "overlaps": {},
+  "cores_slide_in": true,
+  "sealed": true,
+  "smallest_clearance_mm": 0.4,
+  "pod_length_mm": 146.0,
+  "pass": true
+ },
+ "driver board 33 x 36": {
+  "all_parts_valid": true,
+  "worst_overlap_mm3": 0.0,
+  "overlaps": {},
+  "cores_slide_in": true,
+  "sealed": true,
+  "smallest_clearance_mm": 0.1,
+  "pod_length_mm": 154.0,
+  "pass": true
+ },
+ "driver parts 6 mm tall": {
+  "all_parts_valid": true,
+  "worst_overlap_mm3": 0.0,
+  "overlaps": {},
+  "cores_slide_in": true,
+  "sealed": true,
+  "smallest_clearance_mm": 0.06,
+  "pod_length_mm": 149.0,
+  "pass": true
+ },
+ "camera board 24 x 25, holes 21 x 12.5": {
+  "all_parts_valid": true,
+  "worst_overlap_mm3": 0.0,
+  "overlaps": {},
+  "cores_slide_in": true,
+  "sealed": true,
+  "smallest_clearance_mm": 0.4,
+  "pod_length_mm": 149.0,
+  "pass": true
+ },
+ "camera lens 34 mm long, 24 mm wide": {
+  "all_parts_valid": true,
+  "worst_overlap_mm3": 0.0,
+  "overlaps": {},
+  "cores_slide_in": true,
+  "sealed": true,
+  "smallest_clearance_mm": 0.4,
+  "pod_length_mm": 155.0,
+  "pass": true
+ },
+ "eyepiece gap 6.5 mm": {
+  "all_parts_valid": true,
+  "worst_overlap_mm3": 0.0,
+  "overlaps": {},
+  "cores_slide_in": true,
+  "sealed": true,
+  "smallest_clearance_mm": 0.4,
+  "pod_length_mm": 151.2,
+  "pass": true
+ },
+ "eyepiece gap 2.5 mm": {
+  "all_parts_valid": true,
+  "worst_overlap_mm3": 0.0,
+  "overlaps": {},
+  "cores_slide_in": true,
+  "sealed": true,
+  "smallest_clearance_mm": 0.33,
+  "pod_length_mm": 149.0,
+  "pass": true
+ },
+ "display 3 mm thick": {
+  "all_parts_valid": true,
+  "worst_overlap_mm3": 0.0,
+  "overlaps": {},
+  "cores_slide_in": true,
+  "sealed": true,
+  "smallest_clearance_mm": 0.4,
+  "pod_length_mm": 149.0,
+  "pass": true
+ }
+}
